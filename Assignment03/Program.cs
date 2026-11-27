@@ -52,10 +52,25 @@ namespace Assignment03
             // use Replace() to change "Book List" into "Library".
             // Print the result.
 
-            StringBuilder sb = new StringBuilder("Book List - Updated");
-            sb.Replace("Book List", "Library");
+            //StringBuilder sb = new StringBuilder("Book List - Updated");
+            //sb.Replace("Book List", "Library");
 
-            Console.WriteLine(sb);
+            //Console.WriteLine(sb);
+
+            #endregion
+
+            #region Q5
+
+            // Given string title = "Clean Code"; and int pages = 464;
+            // build the sentence "Book: Clean Code, Pages: 464"
+            // using the + operator.
+
+            string title = "Clean Code";
+            int pages = 464;
+
+            string result = "Book: " + title + ", Pages: " + pages;
+
+            Console.WriteLine(result);
 
             #endregion
         }
