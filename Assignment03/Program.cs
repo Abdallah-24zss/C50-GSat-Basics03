@@ -65,12 +65,24 @@ namespace Assignment03
             // build the sentence "Book: Clean Code, Pages: 464"
             // using the + operator.
 
+            //string title = "Clean Code";
+            //int pages = 464;
+
+            //string result = "Book: " + title + ", Pages: " + pages;
+
+            //Console.WriteLine(result);
+
+            #endregion
+
+            #region Q6
+
+            // Build the same sentence as above,
+            // but using string interpolation ($"...").
+
             string title = "Clean Code";
             int pages = 464;
 
-            string result = "Book: " + title + ", Pages: " + pages;
-
-            Console.WriteLine(result);
+            Console.WriteLine($"Book: {title}, Pages: {pages}");
 
             #endregion
         }
