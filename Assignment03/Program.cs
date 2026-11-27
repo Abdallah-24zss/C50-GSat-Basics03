@@ -180,13 +180,28 @@ namespace Assignment03
             // Using the same books array,
             // use a while loop to print every book title.
 
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            int j = 0;
-            while (j < books.Length)
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //int j = 0;
+            //while (j < books.Length)
+            //{
+            //    Console.WriteLine((j + 1) + ". " + books[j]);
+            //    j++;
+            //}
+
+            #endregion
+
+            #region Q14
+
+            // Write a do-while loop that prints "Checking book..."
+            // exactly 3 times.
+
+            int counter = 0;
+            do
             {
-                Console.WriteLine((j + 1) + ". " + books[j]);
-                j++;
+                Console.WriteLine("Checking book...");
+                counter++;
             }
+            while (counter < 3);
 
             #endregion
         }
