@@ -167,14 +167,28 @@ namespace Assignment03
             // use a for loop to print each book with its position number,
             // like 1. Clean Code.
 
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            for (int i = 0; i < books.Length; i++)
-            {
-                Console.WriteLine((i + 1) + ". " + books[i]);
-            }
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //for (int i = 0; i < books.Length; i++)
+            //{
+            //    Console.WriteLine((i + 1) + ". " + books[i]);
+            //}
 
             #endregion
 
+            #region Q13
+
+            // Using the same books array,
+            // use a while loop to print every book title.
+
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            int j = 0;
+            while (j < books.Length)
+            {
+                Console.WriteLine((j + 1) + ". " + books[j]);
+                j++;
+            }
+
+            #endregion
         }
     }
 }
