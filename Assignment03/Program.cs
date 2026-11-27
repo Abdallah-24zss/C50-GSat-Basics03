@@ -38,9 +38,22 @@ namespace Assignment03
             // Append() the text "Book List", then Append() " - Updated" onto the same object.
             // Print the final result.
 
-            StringBuilder sb = new StringBuilder();
-            sb.Append("Book List");
-            sb.Append(" - Updated");
+            //StringBuilder sb = new StringBuilder();
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
+
+            //Console.WriteLine(sb);
+
+            #endregion
+
+            #region Q4
+
+            // Using the StringBuilder from the question above,
+            // use Replace() to change "Book List" into "Library".
+            // Print the result.
+
+            StringBuilder sb = new StringBuilder("Book List - Updated");
+            sb.Replace("Book List", "Library");
 
             Console.WriteLine(sb);
 
