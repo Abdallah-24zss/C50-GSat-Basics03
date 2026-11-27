@@ -90,10 +90,24 @@ namespace Assignment03
 
             // Build the same sentence again, but using string.Format().
 
-            string title = "Clean Code";
-            int pages = 464;
+            //string title = "Clean Code";
+            //int pages = 464;
 
-            Console.WriteLine(string.Format("Book: {0}, Pages: {1}", title, pages));
+            //Console.WriteLine(string.Format("Book: {0}, Pages: {1}", title, pages));
+
+            #endregion
+
+            #region Q8
+
+            // Given int pages = 464; write an if / else statement
+            // that prints "Long Book" if pages is greater than 300,
+            // otherwise prints "Short Book".
+
+            int pages = 464;
+            if (pages > 300)
+               Console.WriteLine("Long Book");
+            else
+              Console.WriteLine("Short Book");
 
             #endregion
         }
