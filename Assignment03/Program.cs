@@ -242,17 +242,37 @@ namespace Assignment03
             // "The Pragmatic Programmer" (skip it with continue,
             // don't stop the loop).
 
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            foreach (string book in books)
-            {
-                if (book == "The Pragmatic Programmer")
-                {
-                    continue;
-                }
-                Console.WriteLine(book);
-            }
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //foreach (string book in books)
+            //{
+            //    if (book == "The Pragmatic Programmer")
+            //    {
+            //        continue;
+            //    }
+            //    Console.WriteLine(book);
+            //}
 
             #endregion
+
+            #region Q18
+
+            // Write a method PrintFirstBook() that prints the first
+            // book in the books array. If the array is empty,
+            // use return to exit the method early instead of
+            // printing anything.
+
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            PrintFirstBook(books);
+
+            #endregion
+        }
+        static void PrintFirstBook(string[] books)
+        {
+            if (books.Length == 0)
+            {
+                return;
+            }
+            Console.WriteLine(books[0]);
         }
     }
 }
